@@ -9,6 +9,8 @@ Greater Noida, India
 <p align="center">
 <a href="https://www.linkedin.com/in/securonox"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:securonox@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email"></a>
+<a href="https://securonox.com"><img src="https://img.shields.io/badge/Website-securonox.com-13233A?style=for-the-badge" alt="Website: securonox.com"></a>
+<a href="https://www.youtube.com/@securonox"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 <a href="https://adarshkscodes.com"><img src="https://img.shields.io/badge/Portfolio-0A1E46?style=for-the-badge" alt="Portfolio"></a>
 </p>
 
@@ -94,4 +96,4 @@ Practising on **TryHackMe** and **PortSwigger Web Security Academy**, and docume
 
 ## 📫 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/securonox) · [securonox@gmail.com](mailto:securonox@gmail.com) · [adarshkscodes.com](https://adarshkscodes.com)
+[securonox.com](https://securonox.com) · [LinkedIn](https://www.linkedin.com/in/securonox) · [YouTube](https://www.youtube.com/@securonox) · [securonox@gmail.com](mailto:securonox@gmail.com) · [adarshkscodes.com](https://adarshkscodes.com)
