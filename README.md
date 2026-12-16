@@ -7,8 +7,8 @@ Greater Noida, India
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/adarshkscodes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:adarshkscodes@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email"></a>
+<a href="https://www.linkedin.com/in/securonox"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:securonox@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email"></a>
 <a href="https://adarshkscodes.com"><img src="https://img.shields.io/badge/Portfolio-0A1E46?style=for-the-badge" alt="Portfolio"></a>
 </p>
 
@@ -47,11 +47,11 @@ Because I've built these systems, I know where they break, and I write fixes dev
 
 | Project | What it demonstrates |
 |---|---|
-| [**web-application-vapt**](https://github.com/adarshkscodes/web-application-vapt) | Full VAPT workflow against OWASP Juice Shop (an intentionally vulnerable training app): recon, enumeration, exploitation, impact analysis and reporting. **6 validated findings**, including a **Critical** SQL injection authentication bypass and a **High** IDOR, with OWASP mapping, severity ratings and remediation. |
-| [**wazuh-soc-lab**](https://github.com/adarshkscodes/wazuh-soc-lab) | 3-machine SOC lab: Windows 11 endpoint with Sysmon, Ubuntu Wazuh manager and Kali analyst host. Investigated authentication failures, File Integrity Monitoring alerts and process-creation events, mapped them to **MITRE ATT&CK**, and wrote 2 incident reports. |
-| [**NFT-Marketplace**](https://github.com/adarshkscodes/NFT-Marketplace) | Built an ERC-721 marketplace, then audited it like an attacker: business logic, ownership transfers, reentrancy and signature replay. **95%+ test coverage** with Foundry fuzz and invariant tests. |
-| [**productauth-chain**](https://github.com/adarshkscodes/productauth-chain) | Blockchain anti-counterfeit platform: Solidity contracts, a REST backend and cryptographic QR verification, threat-modeled for replay and data-integrity attacks. |
-| [**sentinel-security-console**](https://github.com/adarshkscodes/sentinel-security-console) | Front-end prototype (HTML, CSS, JavaScript) of a dashboard for triaging smart contract audit findings, with severity views, an access-control review and a mock emergency-pause drill. All data is simulated. Live on GitHub Pages. |
+| [**web-application-vapt**](https://github.com/securonox/web-application-vapt) | Full VAPT workflow against OWASP Juice Shop (an intentionally vulnerable training app): recon, enumeration, exploitation, impact analysis and reporting. **6 validated findings**, including a **Critical** SQL injection authentication bypass and a **High** IDOR, with OWASP mapping, severity ratings and remediation. |
+| [**wazuh-soc-lab**](https://github.com/securonox/wazuh-soc-lab) | 3-machine SOC lab: Windows 11 endpoint with Sysmon, Ubuntu Wazuh manager and Kali analyst host. Investigated authentication failures, File Integrity Monitoring alerts and process-creation events, mapped them to **MITRE ATT&CK**, and wrote 2 incident reports. |
+| [**NFT-Marketplace**](https://github.com/securonox/NFT-Marketplace) | Built an ERC-721 marketplace, then audited it like an attacker: business logic, ownership transfers, reentrancy and signature replay. **95%+ test coverage** with Foundry fuzz and invariant tests. |
+| [**productauth-chain**](https://github.com/securonox/productauth-chain) | Blockchain anti-counterfeit platform: Solidity contracts, a REST backend and cryptographic QR verification, threat-modeled for replay and data-integrity attacks. |
+| [**sentinel-security-console**](https://github.com/securonox/sentinel-security-console) | Front-end prototype (HTML, CSS, JavaScript) of a dashboard for triaging smart contract audit findings, with severity views, an access-control review and a mock emergency-pause drill. All data is simulated. Live on GitHub Pages. |
 
 > All offensive testing in these projects was performed in my own lab environments or on intentionally vulnerable training applications.
 
@@ -94,4 +94,4 @@ Practising on **TryHackMe** and **PortSwigger Web Security Academy**, and docume
 
 ## 📫 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/adarshkscodes) · [adarshkscodes@gmail.com](mailto:adarshkscodes@gmail.com) · [adarshkscodes.com](https://adarshkscodes.com)
+[LinkedIn](https://www.linkedin.com/in/securonox) · [securonox@gmail.com](mailto:securonox@gmail.com) · [adarshkscodes.com](https://adarshkscodes.com)
